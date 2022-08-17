@@ -8,6 +8,8 @@
 
 ## Class Schema
 
+![](https://lh4.googleusercontent.com/0rlCZVspEdSeNOULRdb1eBhKcav_UYXNPziw0lr4qTIQ4G9z_8h3NBCSW59LTiIpZBysevCsbdeW5h8QdSOL3wFZmBge7IJzyFxOVrj_KwUQVCBWhQ_XuvaTnbxF5-LDPA=w1280)
+
 ## Mockup
 [Mockups PetCoding.pdf](https://github.com/IntroCompuMovil202230/PetPlanet/files/9356569/Mockups.PetCoding.pdf)
 
