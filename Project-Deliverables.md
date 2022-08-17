@@ -8,4 +8,6 @@
 
 ## Class Schema
 
-## Mockups
+## Mockup
+[Mockups PetCoding.pdf](https://github.com/IntroCompuMovil202230/PetPlanet/files/9356569/Mockups.PetCoding.pdf)
+
