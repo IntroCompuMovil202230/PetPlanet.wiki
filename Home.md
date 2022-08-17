@@ -1,1 +1,1 @@
-Welcome to the PetPlanet wiki!
+![](https://lh3.googleusercontent.com/l-3_zIvnuj2pNpEiXLmMVtTaDwOAEmaBjlTvTS-u_vT9qvWXmJyW0pyOTpH-bGRlEYSFes9icS3fkuiPOqkzksY9iKsXrZay_fWsvb5ncWFKvRSciLxMEjelb89AYnwxUw=w1280)
