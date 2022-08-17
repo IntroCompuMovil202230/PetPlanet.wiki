@@ -1,15 +1,18 @@
 # PetCoding Team
 
 ## Daniel Eduardo Castellanos
-### Biografia
+
+Estudiante de 10 semestre de ingenieria de sistemas con lenguajes de programación como java, c++ y phyton mi interes como ingeniero son la computacion grafica, el desarrollo de videojuegos y el manejo de proyectos
 
 ## Karol Geraldine Ceballos
+
 Estudiante de 8 semestre de ingeniería de sistemas con conocimiento en lenguajes de programación como java, c++, Python, mis intereses son desarrollo de paginas web y mi pasión es bailar y dibujar.
 
 ## Juan Sebastián Galeano
 ### Biografia
 
 ## Angie Tatiana Peña
+
 Estudiante de Octavo semestre de Ingeniería en la Pontificia Universidad Javeriana, me apasiona la programación, actualmente conozco lenguajes como Java, C++, Python, R, trabajo con Devops, metodologías ágiles. Me gusta la lectura, el cielo, dibujar, la música, soy una persona extrovertida, actualmente me encuentro trabajando como desarrollador Junior.
 
 ## Juan Pablo Sanchez
