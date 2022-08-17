@@ -3,9 +3,6 @@
 
 # PetCoding Team Structure
 
-![](https://lh3.googleusercontent.com/qojCWZ4h2wR3dDpBAv7I2IpDG78C_R-Y4DikOL7ZqaImEsUa8DGssMM0VB7UYZxYYCn6LYGgkoN_95XAjBZ9Bhi1yy57zCLMiUs8bI5lL4gO4tbZAyTjLZn8VJFL1SLyRw=w1280)
-
-
 **Total Team Size**: [5]
 
 | Role               | Name   | Email   |
@@ -39,3 +36,6 @@
 - [ ] Test develop
 - [ ] Maintains Quality
 - [ ] Test Coverage
+
+
+![](https://lh3.googleusercontent.com/qojCWZ4h2wR3dDpBAv7I2IpDG78C_R-Y4DikOL7ZqaImEsUa8DGssMM0VB7UYZxYYCn6LYGgkoN_95XAjBZ9Bhi1yy57zCLMiUs8bI5lL4gO4tbZAyTjLZn8VJFL1SLyRw=w1280)
