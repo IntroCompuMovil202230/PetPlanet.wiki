@@ -12,6 +12,8 @@ Nombre del proyecto: PetPlanet
 
 ## Mockups:
 
+[Mockups](wiki/Project-Deliverables#mockup)
+
 ## Diagrama de clase:
 
 ![diagramaclases](https://user-images.githubusercontent.com/50275221/185842033-318daa27-771c-46a0-8e37-e14dc269b3da.jpeg)
