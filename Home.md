@@ -12,7 +12,7 @@ Nombre del proyecto: PetPlanet
 
 ## Mockups:
 
-[Mockups](wiki/Project-Deliverables#mockup)
+[Mockups](assets/Mockups.PetCoding.pdf)
 
 ## Diagrama de clase:
 
