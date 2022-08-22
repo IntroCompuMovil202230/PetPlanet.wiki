@@ -2,13 +2,15 @@
 
 ## Use Case Diagram
 
-![](https://lh4.googleusercontent.com/JnX1T_pSFSuOZcjBDDiPvDEG9HnjODQIglV-Ep6wlJBlq1GyoSCSVOxn7J5uYLxF1W1wlH3erYezu9pP7OK0Rd2AZ3Wap5C2l_xxO29hS0DZgYlm1hoiHfPjvvlCp4elBA=w1280)
+
+![casosuso](https://user-images.githubusercontent.com/50275221/185842154-69253abc-ce9b-4ca9-8f18-3134a75d0a0c.jpeg)
 
 
 
 ## Class Schema
 
-![](https://lh4.googleusercontent.com/0rlCZVspEdSeNOULRdb1eBhKcav_UYXNPziw0lr4qTIQ4G9z_8h3NBCSW59LTiIpZBysevCsbdeW5h8QdSOL3wFZmBge7IJzyFxOVrj_KwUQVCBWhQ_XuvaTnbxF5-LDPA=w1280)
+![diagramaclases](https://user-images.githubusercontent.com/50275221/185842164-8f2a87a4-3f11-4215-b35c-1fef06737f61.jpeg)
+
 
 ## Mockup
 [Mockups PetCoding.pdf](https://github.com/IntroCompuMovil202230/PetPlanet/files/9356569/Mockups.PetCoding.pdf)
