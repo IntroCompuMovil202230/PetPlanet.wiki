@@ -12,9 +12,10 @@ Nombre del proyecto: PetPlanet
 
 ## Mockups:
 
-[Mockups](assets/Mockups.PetCoding.pdf)
+[Mockups.PetCoding.pdf](https://github.com/IntroCompuMovil202230/PetPlanet/files/9391370/Mockups.PetCoding.1.pdf)
 
 ## Diagrama de clase:
+
 
 ![diagramaclases](https://user-images.githubusercontent.com/50275221/185842033-318daa27-771c-46a0-8e37-e14dc269b3da.jpeg)
 
