@@ -12,9 +12,6 @@ Estudiante de 10 semestre de ingenieria de sistemas con lenguajes de programaci�
 
 Estudiante de 8 semestre de ingeniería de sistemas con conocimiento en lenguajes de programación como java, c++, Python, mis intereses son desarrollo de paginas web y mi pasión es bailar y dibujar.
 
-## Juan Sebastián Galeano
-### Biografia
-
 ## Angie Tatiana Peña 
 ![fototatiana](https://user-images.githubusercontent.com/50275221/185842392-c7e848dd-eb98-4796-a97d-6434d56998b9.jpeg)
 
